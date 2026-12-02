@@ -24,6 +24,7 @@ const specificImageOptions: Record<string, Partial<ImageOptions> | false> = {
   'sign.png': false,
   'sign2.png': false,
   'logo.png': false,
+  'old-version-print.png': false,
   'me.JPEG': {
     maxWidth: 600,
     maxHeight: 600,
