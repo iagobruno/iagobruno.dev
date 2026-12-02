@@ -29,6 +29,28 @@ export const list: Item[] = [
     repo: 'https://github.com/iagobruno/theme-toggle-effect',
   },
   {
+    title: 'vocabulary',
+    description:
+      'Um web app para aprender novas palavras em formato de feed vertical similar ao TikTok.',
+    image: '/images/vocabulary-print.png',
+    link: 'https://iagobruno.github.io/vocabulary/',
+    repo: 'https://github.com/iagobruno/vocabulary',
+  },
+  {
+    title: 'encontro',
+    description: 'Webapp de videoconferência sem cadastro, com interface inspirada no Google Meet.',
+    image: '/images/encontro-print.png',
+    // link: 'https://github.com/iagobruno/encontro',
+    repo: 'https://github.com/iagobruno/encontro',
+  },
+  {
+    title: 'drop-share',
+    description: 'Compartilhamento anônimo de arquivos zipados com criptografia.',
+    image: '/images/drop-share-print.png',
+    // link: 'https://iagobruno.github.io/drop-share/',
+    repo: 'https://github.com/iagobruno/drop-share',
+  },
+  {
     title: 'navbar-as-splashscreen-demo',
     description:
       'Uma tela de carregamento que vira uma barra de navegação após o site ser totalmente carregado.',
