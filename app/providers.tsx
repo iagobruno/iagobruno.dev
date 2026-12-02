@@ -20,22 +20,22 @@ export function Providers({ children }: PropsWithChildren) {
     });
 
     // Setup PostHog
-    if (
-      process.env.NODE_ENV != 'development' &&
-      !location.href.includes('no-posthog') &&
-      !location.href.includes('ngrok') &&
-      !location.href.includes('localhost') &&
-      process.env.NEXT_PUBLIC_POSTHOG_KEY
-    ) {
-      posthog.init(process.env.NEXT_PUBLIC_POSTHOG_KEY as string, {
-        api_host: process.env.NEXT_PUBLIC_POSTHOG_HOST || 'https://us.i.posthog.com',
-        person_profiles: 'identified_only', // or 'always' to create profiles for anonymous users as well
-        capture_pageview: 'history_change',
-        autocapture: false,
-        defaults: '2025-11-30',
-      });
-      // posthog.debug(); // Debug captured events
-    }
+    // if (
+    //   process.env.NODE_ENV != 'development' &&
+    //   !location.href.includes('no-posthog') &&
+    //   !location.href.includes('ngrok') &&
+    //   !location.href.includes('localhost') &&
+    //   process.env.NEXT_PUBLIC_POSTHOG_KEY
+    // ) {
+    //   posthog.init(process.env.NEXT_PUBLIC_POSTHOG_KEY as string, {
+    //     api_host: process.env.NEXT_PUBLIC_POSTHOG_HOST || 'https://us.i.posthog.com',
+    //     person_profiles: 'identified_only', // or 'always' to create profiles for anonymous users as well
+    //     capture_pageview: 'history_change',
+    //     autocapture: false,
+    //     defaults: '2025-11-30',
+    //   });
+    //   // posthog.debug(); // Debug captured events
+    // }
 
     setTimeout(() => {
       document.documentElement.classList.remove('loading');
