@@ -1,0 +1,32 @@
+# Iago Bruno
+
+> Desenvolvedor de software Full-Stack brasileiro com mais de 10 anos de experiência e foco em desenvolvimento Front-End. 
+
+## Sobre
+
+Iago é um desenvolvedor autodidata com vasta experiência em criar produtos digitais, ferramentas até aplicações de grande porte. Trabalha da concepção ao deploy e está disponível para novas oportunidades.
+
+## Serviços
+
+- Plataformas digitais, aplicações web e soluções SaaS sob medida.
+- Automações e integrações para reduzir tarefas manuais e otimizar processos.
+- Sites institucionais e landing pages responsivos, com foco em conversão e SEO.
+- Aplicações web instaláveis, com suporte offline e notificações.
+- Sistemas em tempo real com WebSockets.
+- Produtos SaaS com arquitetura multi-tenant, pagamentos, autenticação e deploy contínuo.
+
+## Tecnologias e ferramentas
+
+TypeScript, JavaScript, React, Next.js, Vue, Nuxt, Node.js, PHP, Laravel, Docker, Tailwind CSS, GraphQL, WebSockets, Bun, MySQL, PostgreSQL, MongoDB, Redis, Firebase, GSAP e Figma.
+
+## Links
+
+- [Início e portfólio](https://iagobruno.dev/) — apresentação, serviços e projetos selecionados.
+- [Experimentos](https://iagobruno.dev/labs) — pequenos projetos e experiências de programação.
+- [Agora](https://iagobruno.dev/now) — atividades e interesses atuais de Iago; conteúdo sujeito a mudanças.
+- [Ferramentas e setup](https://iagobruno.dev/uses) — hardware, software e tecnologias usados no trabalho.
+- [Links e contato](https://iagobruno.dev/links) — redes sociais, currículo e formas de contato.
+- [Instagram](https://instagram.com/iagobruno.dev)
+- [GitHub](https://github.com/iagobruno)
+- [LinkedIn](https://www.linkedin.com/in/iagobruno)
+
