@@ -6,4 +6,4 @@
 :HL["/_next/static/chunks/1pdplg5hcut0k.css","style"]
 :HL["/images/blurred-background.avif","image"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"UK60jYS6Y1zTfxOkAa9j6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ZLmmurWujTf9fy1v6XBQy","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
