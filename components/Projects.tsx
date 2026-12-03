@@ -109,7 +109,7 @@ export default function Projects() {
   return (
     <section
       id="projects"
-      className="w-full px-safe-offset-8 py-10 md:py-16 relative z-10 bg-white dark:bg-neutral-950"
+      className="w-full px-safe-offset-8 pb-10 md:pb-16 pt-12 md:pt-5 relative z-10 bg-white dark:bg-neutral-950"
     >
       <div className="max-w-(--max-content-width) mx-auto">
         <header className="text-center mb-10 md:mb-14">
