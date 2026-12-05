@@ -35,6 +35,10 @@ export default function RootLayout({ children }: PropsWithChildren) {
       suppressHydrationWarning
     >
       <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personStructuredData) }}
+        />
         <Scripts />
         <meta name="darkreader-lock" />
         <link
@@ -98,4 +102,18 @@ export const viewport: Viewport = {
   maximumScale: 1,
   userScalable: false,
   viewportFit: 'cover',
+};
+
+const personStructuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Iago Bruno',
+  url: 'https://iagobruno.dev',
+  description:
+    'Desenvolvedor de software Full-Stack com mais de 10 anos de experiência e foco em desenvolvimento Front-End, criação de produtos digitais, interfaces elegantes, desempenho e qualidade de código.',
+  sameAs: [
+    'https://github.com/iagobruno',
+    'https://instagram.com/iagobruno.dev',
+    'https://www.linkedin.com/in/iagobruno',
+  ],
 };
