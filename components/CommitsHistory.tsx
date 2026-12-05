@@ -84,13 +84,31 @@ export default function CommitsHistory() {
             }}
             fontSize={12}
             blockMargin={5}
-            renderBlock={(block, activity) =>
-              cloneElement(block, {
-                'data-tooltip-id': 'commit',
-                'data-tooltip-content': `${activity.count} commits em ${format(new Date(activity.date + ' 00:00:00'), 'dd/MM/yyyy')}`,
-                'data-tooltip-place': 'top',
-              })
-            }
+            renderBlock={(block, activity) => {
+              const showDayCounter = true;
+              return (
+                <g>
+                  {cloneElement(block, {
+                    'data-tooltip-id': 'commit',
+                    'data-tooltip-content': `${activity.count} commits em ${format(new Date(activity.date + ' 00:00:00'), 'dd/MM/yyyy')}`,
+                    'data-tooltip-place': 'top',
+                  })}
+                  {showDayCounter && (
+                    <text
+                      x={Number(block.props.x ?? 0) + 6.5}
+                      y={Number(block.props.y ?? 0) + 8.5}
+                      textAnchor="middle"
+                      fontSize="8"
+                      fontWeight="500"
+                      fill={(theme === 'system' ? systemTheme : theme) === 'dark' ? '#000' : '#fff'}
+                      pointerEvents="none"
+                    >
+                      {activity.count > 0 ? activity.count : ''}
+                    </text>
+                  )}
+                </g>
+              );
+            }}
             transformData={(contributions) => {
               if (!totalCount)
                 setTotalCount(contributions.reduce((acc, curr) => acc + curr.count, 0));
