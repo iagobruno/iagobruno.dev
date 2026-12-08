@@ -96,7 +96,7 @@ export default function CommitsHistory() {
                   {showDayCounter && (
                     <text
                       x={Number(block.props.x ?? 0) + 6.5}
-                      y={Number(block.props.y ?? 0) + 8.5}
+                      y={Number(block.props.y ?? 0) + 9.1}
                       textAnchor="middle"
                       fontSize="8"
                       fontWeight="500"

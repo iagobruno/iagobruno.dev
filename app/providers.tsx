@@ -24,6 +24,7 @@ export function Providers({ children }: PropsWithChildren) {
       process.env.NODE_ENV != 'development' &&
       !location.href.includes('no-posthog') &&
       !location.href.includes('ngrok') &&
+      !location.href.includes('trycloudflare.com') &&
       !location.href.includes('localhost') &&
       process.env.NEXT_PUBLIC_POSTHOG_KEY
     ) {
